@@ -91,7 +91,7 @@ python generate_samples.py --force
 
 ## Demo
 
-Demo video: https://drive.google.com/file/d/1eBmaJd8rpCiTBrw0SvurRUqohLOMa9Bi/view?usp=sharing
+Demo video: https://drive.google.com/file/d/1JYXLpAx-mEymkbj62zWiQOasPmYFm30A/view?usp=sharing
 
 ## Design notes
 
