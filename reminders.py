@@ -72,7 +72,14 @@ def run_reminders(data):
     due = 0
 
     for appointment in data["appointments"]:
-        if not needs_reminder(appointment, now, hours_before):
+        try:
+            if not needs_reminder(appointment, now, hours_before):
+                continue
+        except (KeyError, ValueError):
+            message = (f"ID {appointment.get('id', '?')} | SKIPPED | "
+                       "missing or invalid date/time")
+            logging.warning(message)
+            print(message)
             continue
         due += 1
         label = f"appointment {appointment['id']} ({appointment['name']})"
