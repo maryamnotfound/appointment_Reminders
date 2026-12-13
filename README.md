@@ -7,8 +7,8 @@ A Python command-line tool that stores appointments in a JSON file. It also send
 Requires Python 3.8 or newer. No extra packages are needed.
 
 ```bash
-git clone https://github.com/maryamnotfound/appointment-reminder-service.git
-cd appointment-reminder-service
+git clone https://github.com/maryamnotfound/appointment_Reminders.git
+cd appointment_Reminders
 ```
 
 ## Usage
@@ -44,11 +44,11 @@ No real email is sent. Each simulated send fails 30% of the time. There are up t
 ## Sample log
 
 ```text
-2026-12-12 18:09:55 | ID 12 | attempt 1/3 | FAILED | simulated send failure
-2026-12-12 18:09:55 | ID 12 | attempt 2/3 | SENT
-2026-12-12 18:09:55 | ID 13 | attempt 1/3 | FAILED | simulated send failure
-2026-12-12 18:09:55 | ID 13 | attempt 2/3 | FAILED | simulated send failure
-2026-12-12 18:09:55 | ID 13 | attempt 3/3 | FAILED | simulated send failure
+2026-12-13 20:26:30 | ID 4 | attempt 1/3 | FAILED | simulated send failure
+2026-12-13 20:26:30 | ID 4 | attempt 2/3 | SENT
+2026-12-13 20:26:30 | ID 5 | attempt 1/3 | FAILED | simulated send failure
+2026-12-13 20:26:30 | ID 5 | attempt 2/3 | SENT
+2026-12-13 20:26:30 | ID 8 | attempt 1/3 | SENT
 ```
 
 ## Sample data
