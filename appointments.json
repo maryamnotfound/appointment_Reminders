@@ -20,16 +20,14 @@
       "name": "Omar Sheikh",
       "date": "2026-12-14",
       "time": "10:30",
-      "email": "omar.sheikh@example.com",
-      "reminder_sent": true
+      "email": "omar.sheikh@example.com"
     },
     {
       "id": 5,
       "name": "Bilal Ahmed",
       "date": "2026-12-14",
       "time": "10:00",
-      "email": "bilal.ahmed@example.com",
-      "reminder_sent": true
+      "email": "bilal.ahmed@example.com"
     },
     {
       "id": 6,
@@ -50,8 +48,7 @@
       "name": "Hira Siddiqui",
       "date": "2026-12-14",
       "time": "10:00",
-      "email": "hira.siddiqui@example.com",
-      "reminder_sent": true
+      "email": "hira.siddiqui@example.com"
     }
   ]
 }
