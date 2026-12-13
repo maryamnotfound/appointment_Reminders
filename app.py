@@ -137,9 +137,9 @@ def main():
     elif args.command == "remind":
         try:
             run_reminders(data)
+            save_data(data)
         except ValueError as error:
             sys.exit(f"Error: {error}")
-        save_data(data)
 
 
 if __name__ == "__main__":
